@@ -8,4 +8,8 @@ export class DogService {
   public introduce(): string {
     return 'my name is jerry';
   }
+  public modifyDetail(): string {
+    return 'successfully modified';
+  }
 }
+ 
